@@ -14,11 +14,11 @@ You are an expert in helping users install and configure Beartropy Alert System 
 
 ## Requirements
 
-- PHP >= 8.1
-- Laravel >= 11.x
-- Livewire >= 3.x
-- beartropy/ui (installed automatically)
-- beartropy/tables (installed automatically)
+- PHP >= 8.2
+- Laravel 11.x, 12.x or 13.x
+- Livewire 3.7+ or 4.x
+- beartropy/ui >= 1.0.20 (installed automatically)
+- beartropy/tables >= 3.0.2 (installed automatically)
 
 ---
 
